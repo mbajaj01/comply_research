@@ -1,0 +1,12 @@
+{
+  "must_match_any": [
+    "example keyword one",
+    "example keyword two",
+    "example keyword three"
+  ],
+  "exclude_if_contains": [
+    "hiring",
+    "job opening",
+    "we are hiring"
+  ]
+}

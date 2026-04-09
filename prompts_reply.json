@@ -1,0 +1,4 @@
+{
+  "instructions": "Read the Reddit post or comment below and draft a reply that adds genuine value to the discussion. If the product is directly relevant to the problem being described, mention it naturally — include the URL and a one-sentence explanation of why it helps. If the product is not a strong fit, write a helpful reply anyway without forcing a mention. Do not start with 'I' or sycophantic phrases like 'Great question'.",
+  "output_format": "Reply text only. No title, no preamble, no explanation of your reasoning. Write exactly what should be posted as the reply."
+}

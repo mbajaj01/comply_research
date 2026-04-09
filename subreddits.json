@@ -1,0 +1,5 @@
+[
+  { "name": "SaaS",       "scan_posts": true,  "scan_comments": true  },
+  { "name": "startups",   "scan_posts": true,  "scan_comments": false },
+  { "name": "microsaas",  "scan_posts": true,  "scan_comments": true  }
+]
